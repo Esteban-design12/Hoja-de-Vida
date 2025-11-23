@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder | Efrain Esteban Murcia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">E.Murcia<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Volver al Portafolio</a></li>
+        </ul>
+    </nav>
+
+    <header class="project-hero">
+        <h1>PC Builder</h1>
+        <p style="color: #38bdf8; font-weight: 600;">UI · Diseño Interactivo</p>
+    </header>
+
+    <section class="project-content">
+        <div class="project-intro-grid">
+            <div class="intro-text">
+                <h2>Sobre el Proyecto</h2>
+                <p>PC Builder es una interfaz web pensada para ayudar al usuario a elegir componentes y armar su propio PC. Incluye catálogo de piezas, filtros, comparaciones y una sección de cuenta para gestionar pedidos.</p>
+            </div>
+            <div class="intro-meta">
+                <div class="meta-box">
+                    <h4>Rol</h4>
+                    <p>Diseño UI, prototipo de interacción y maquetación front-end.</p>
+                </div>
+                <div class="meta-box">
+                    <h4>Tecnologías</h4>
+                    <p>HTML / CSS / JS<br><span style="font-size: 0.85rem; color: var(--text-muted);">Estética Dark + Neón</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-highlight">
+            <h3>Características Principales</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Catálogo con tarjetas de componentes y etiquetas de uso.</li>
+                <li><i class="fas fa-filter"></i> Filtros por tipo de pieza, marca y presupuesto.</li>
+                <li><i class="fas fa-user-cog"></i> Sección "My Account" para perfil, pedidos y direcciones.</li>
+                <li><i class="fas fa-palette"></i> Estética oscura con acentos en verde neón.</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title-small">Modelo de Datos & Flujo</h2>
+        <div class="info-grid-2">
+            <div class="info-card">
+                <h4><i class="fas fa-database"></i> Entidades Principales</h4>
+                <p>Usuarios, Componentes (GPU, CPU, RAM, etc.), Carrito, Pedidos y Direcciones de envío. Cada entidad se relaciona con el flujo de compra y armado del PC.</p>
+            </div>
+            <div class="info-card">
+                <h4><i class="fas fa-random"></i> Flujo del Usuario</h4>
+                <p>El usuario explora el catálogo, filtra componentes según sus necesidades, añade piezas al carrito y finaliza el pedido desde su cuenta, donde también puede revisar historiales.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title-small">Arquitectura de la Interfaz</h2>
+        <div class="info-grid-2">
+            <div class="info-card">
+                <h5>Home / Hero</h5>
+                <p class="small-text">Sección hero con mensaje principal, call-to-action y visuales de componentes para contextualizar.</p>
+            </div>
+            <div class="info-card">
+                <h5>Catálogo</h5>
+                <p class="small-text">Rejilla de tarjetas con imagen del producto. Etiquetas como "4K Gaming" o "Budget" para orientar.</p>
+            </div>
+            <div class="info-card">
+                <h5>Constructor</h5>
+                <p class="small-text">Tabla donde cada fila es un componente. Selección de piezas y resumen de costo total.</p>
+            </div>
+            <div class="info-card">
+                <h5>My Account</h5>
+                <p class="small-text">Panel con datos del usuario, formulario de edición y secciones para pedidos guardados.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title-small">Galería de Interfaces</h2>
+        <p style="margin-bottom: 30px; color: var(--text-muted);">Pantallas clave: catálogo, home principal y cuenta.</p>
+        
+        <div class="gallery-row">
+            <div class="gallery-img">
+                <img src="images/PCBUILDER1.png" alt="Home - Green Hero">
+                <span>Home</span>
+            </div>
+            <div class="gallery-img">
+                <img src="images/PCBUILDER2.png" alt="My Account - Matrix Effect">
+                <span>My Account</span>
+            </div>
+            <div class="gallery-img">
+                <img src="images/PCBUILDER3.png" alt="My Account - Table List">
+                <span>Assemble your PC</span>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="project-nav">
+        <a href="index.html" class="btn-secondary"><i class="fas fa-arrow-left"></i> Volver</a>
+        <a href="verna.html" class="btn-primary">Siguiente: Verna <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

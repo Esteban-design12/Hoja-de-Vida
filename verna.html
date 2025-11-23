@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verna | Efrain Esteban Murcia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">E.Murcia<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Volver al Portafolio</a></li>
+        </ul>
+    </nav>
+
+    <header class="project-hero">
+        <h1>Verna</h1>
+        <p style="color: #fbbf24; font-weight: 600;">Serie Pictórica · Análisis Visual</p>
+    </header>
+
+    <section class="project-content">
+        <div class="project-intro-grid">
+            <div class="intro-text">
+                <h2>Sobre el Proyecto</h2>
+                <p>Verna es una serie pictórica que combina figuras orgánicas con fondos geométricos, explorando la tensión entre forma, color y simbolismo. El sitio web funciona como galería digital donde cada obra tiene su propia ficha y lectura guiada.</p>
+            </div>
+            <div class="intro-meta">
+                <div class="meta-box">
+                    <h4>Rol</h4>
+                    <p>Fotografía de obra y diseño de interfaz.</p>
+                </div>
+                <div class="meta-box">
+                    <h4>Tecnologías</h4>
+                    <p>Wix Studio · HTML · CSS · JS</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-highlight">
+            <h3>Experiencia del Sitio</h3>
+            <ul>
+                <li><i class="fas fa-images"></i> Galería de obras con tarjetas limpias y jerarquía clara.</li>
+                <li><i class="fas fa-expand"></i> Página de detalle con la pintura en formato protagonista.</li>
+                <li><i class="fas fa-align-left"></i> Textos curatoriales que acompañan la lectura de la obra.</li>
+                <li><i class="fas fa-crop-alt"></i> Diseño minimalista que prioriza la imagen y la textura.</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title-small">Modelo de Datos & Flujo</h2>
+        <div class="info-grid-2">
+            <div class="info-card">
+                <h4><i class="fas fa-database"></i> Entidades Principales</h4>
+                <p>Obras (pinturas individuales), Series (conjuntos de obras), Textos (análisis y descripciones) y Recursos visuales (fotografías en alta resolución).</p>
+            </div>
+            <div class="info-card">
+                <h4><i class="fas fa-random"></i> Flujo del Usuario</h4>
+                <p>El recorrido comienza en la galería general, sigue a la ficha de cada obra y termina en la lectura guiada, donde se explican elementos de composición, color y narrativa visual.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title-small">Diseño en Rejilla</h2>
+        <div class="info-grid-2">
+            <div class="info-card">
+                <h5>Home / Galería</h5>
+                <p class="small-text">Rejilla de tarjetas con miniatura de la obra, título y breve descripción. Jerarquía visual centrada en la imagen.</p>
+            </div>
+            <div class="info-card">
+                <h5>Detalle de Obra</h5>
+                <p class="small-text">La obra se muestra a gran tamaño sobre fondo neutro. Texto descriptivo y análisis formal en la parte inferior.</p>
+            </div>
+            <div class="info-card">
+                <h5>Lectura Guiada</h5>
+                <p class="small-text">Tarjetas que destacan puntos clave de la composición. Comentarios sobre ritmo, figura-fondo y uso del color.</p>
+            </div>
+            <div class="info-card">
+                <h5>Navegación</h5>
+                <p class="small-text">Menú superior simple con acceso a series y contacto. Diseño responsive para escritorio y móvil.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title-small">Galería de Pantallas</h2>
+        <p style="margin-bottom: 30px; color: var(--text-muted);">Lectura guiada, detalle de obra y galería general.</p>
+        
+        <div class="gallery-row">
+            <div class="gallery-img">
+                <img src="images/verna.png" alt="Galería Principal">
+                <span>Galería Principal</span>
+            </div>
+            <div class="gallery-img">
+                <img src="images/verna2.png" alt="Detalle de Obra">
+                <span>Detalle de Obra</span>
+            </div>
+            <div class="gallery-img">
+                <img src="images/verna3.png" alt="Lectura Guiada">
+                <span>Lectura Guiada</span>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="project-nav">
+        <a href="pcbuilder.html" class="btn-secondary"><i class="fas fa-arrow-left"></i> Anterior</a>
+        <a href="truequeu.html" class="btn-primary">Siguiente: Trueque U <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
